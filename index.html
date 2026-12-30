@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOVA — WZ Metas, Livestreams &amp; Videos</title>
+  <meta name="description" content="WZ metas, settings, livestreams, videos, and every place to find NOVA online. Tested loadouts, live mayhem, zero filler.">
+  <meta name="theme-color" content="#0a0c0b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/stream-hero.jpg" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="NOVA, home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-name" data-brand>NOVA</span>
+        <span class="brand-tag">WZ</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#metas">WZ Metas</a>
+        <a href="#videos">Videos</a>
+        <a href="#settings">Settings</a>
+        <a href="#streams">Streams</a>
+        <a href="#socials">Socials</a>
+        <a class="nav-cta js-live-link" href="https://www.twitch.tv/bk_manager" target="_blank" rel="noopener noreferrer">
+          <i class="live-dot live-dot--pulse" aria-hidden="true"></i>
+          <span data-live-cta-label>Watch live</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="container noscript"><p>Turn on JavaScript to load the loadouts, settings, videos, schedule, and social links.</p></div>
+  </noscript>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="status-dot" aria-hidden="true"></span> Streamer · WZ meta nerd · Content creator</p>
+          <h1 id="hero-title" class="reveal" style="--delay: 70ms">Meta.<br>Mayhem.<br><span>On repeat.</span></h1>
+          <p class="hero-lead reveal" style="--delay: 140ms">I’m <span data-brand-display>Nova</span>. I test the Warzone meta, break down the loadouts, and take them live — so your next drop hits different.</p>
+          <div class="hero-actions reveal" style="--delay: 210ms">
+            <a class="btn btn--lime js-live-link" href="https://www.twitch.tv/bk_manager" target="_blank" rel="noopener noreferrer">
+              <i class="live-dot live-dot--pulse" aria-hidden="true"></i>
+              <span data-live-cta-label>Watch live</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#metas">See today’s meta <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials reveal" style="--delay: 280ms">
+            <span class="hero-socials-label">Find me on</span>
+            <div class="social-icons" id="hero-socials"></div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" style="--delay: 160ms">
+          <div class="hero-stage">
+            <a class="stream-frame js-live-link" href="https://www.twitch.tv/bk_manager" target="_blank" rel="noopener noreferrer" aria-label="Watch live on Twitch (opens in a new tab)">
+              <img src="assets/stream-hero.jpg" width="880" height="1184" alt="" fetchpriority="high">
+              <span class="stream-shade" aria-hidden="true"></span>
+              <span class="stream-frame-top" aria-hidden="true">
+                <span class="live-pill" data-live-badge><i></i><span data-live-label>LIVE NOW</span></span>
+                <span class="mode-pill">WZ · Resurgence</span>
+              </span>
+              <span class="stream-frame-play" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              </span>
+              <span class="stream-frame-bottom" aria-hidden="true">
+                <span class="frame-kicker" data-live-kicker>On stream right now</span>
+                <strong data-live-title>Ranked grind &amp; chat loadouts</strong>
+                <span class="frame-meta">
+                  <span data-stream-handle>twitch.tv/bk_manager</span>
+                  <span class="frame-viewers" data-live-viewers-wrap><i></i><span data-live-viewers>1.2K</span> watching</span>
+                </span>
+              </span>
+            </a>
+
+            <div class="hero-chip hero-chip--tested" aria-hidden="true">
+              <span class="chip-check">✓</span>
+              <div><strong>Tested in ranked</strong><span>No-guesswork loadouts</span></div>
+            </div>
+
+            <div class="hero-chip hero-chip--pick">
+              <span class="chip-pick-label">Today’s pick</span>
+              <strong>S-TIER SMG</strong>
+              <a class="chip-pick-link" href="#metas">See the build <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>WZ Metas</span><i>✦</i><span>Live Streams</span><i>✦</i><span>Loadout Tests</span><i>✦</i><span>Ranked Grinds</span><i>✦</i><span>Community Games</span><i>✦</i><span>No Filler</span><i>✦</i>
+        </div>
+        <div class="ticker-group">
+          <span>WZ Metas</span><i>✦</i><span>Live Streams</span><i>✦</i><span>Loadout Tests</span><i>✦</i><span>Ranked Grinds</span><i>✦</i><span>Community Games</span><i>✦</i><span>No Filler</span><i>✦</i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--light metas" id="metas" aria-labelledby="metas-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">01</span> WZ metas</p>
+            <h2 id="metas-title">The meta,<br><span class="outline">minus the</span><br>guesswork.</h2>
+          </div>
+          <div class="section-side">
+            <p>Tested in ranked, tweaked for real fights. Copy a loadout, drop in, and tell me what you hit.</p>
+            <div class="section-tags">
+              <span>Updated weekly</span>
+              <span>Ranked-tested</span>
+              <span>WZ · Resurgence</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-row reveal">
+          <div class="filters" id="meta-filters" role="group" aria-label="Filter WZ loadouts"></div>
+          <p class="meta-count" id="meta-count" aria-live="polite"></p>
+        </div>
+
+        <div class="meta-grid" id="meta-grid"></div>
+      </div>
+    </section>
+
+    <section class="section videos" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">02</span> Latest videos</p>
+            <h2 id="videos-title">Fresh from<br><span class="text-lime">the feed.</span></h2>
+          </div>
+          <div class="section-side">
+            <p>Loadout breakdowns, ranked highlights, and the occasional 1v4 you have to see to believe.</p>
+            <a class="text-link" data-channel-link href="https://www.youtube.com/@bk_manager" target="_blank" rel="noopener noreferrer">Visit the channel <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="video-grid" id="video-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--light settings" id="settings" aria-labelledby="settings-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-num">03</span> Settings</p>
+            <h2 id="settings-title">My setup.<br><span class="outline">Pro picks.</span></h2>
+          </div>
+          <div class="section-side">
+            <p>My full in-game setup, plus a selection of pro settings I rate. Try them, then tweak them until they feel right for you.</p>
+            <div class="section-tags">
+              <span>My settings</span>
+              <span>Pro settings</span>
+              <span>Updated weekly</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="my-settings reveal">
+          <div class="my-settings-head">
+            <div>
+              <p class="my-settings-kicker">My settings</p>
+              <h3>How I play.</h3>
+            </div>
+            <span class="my-settings-platform" data-settings-platform>PC · Controller</span>
+          </div>
+          <div class="my-settings-groups" id="my-settings-groups"></div>
+        </div>
+
+        <div class="pro-settings-head reveal">
+          <h3>Pro settings</h3>
+          <p>A selection of pro setups I rate right now.</p>
+        </div>
+        <div class="pro-grid" id="pro-grid"></div>
+      </div>
+    </section>
+
+    <section class="section streams" id="streams" aria-labelledby="streams-title">
+      <div class="container">
+        <div class="streams-panel reveal">
+          <div class="streams-copy">
+            <p class="eyebrow eyebrow--dark"><span class="eyebrow-num">04</span> Livestreams</p>
+            <h2 id="streams-title">Catch me<br><span class="outline-dark">live.</span></h2>
+            <p>Ranked grinds, community loadout tests, and Customs with chat. No script, no filter — just good games and better company.</p>
+            <div class="streams-actions">
+              <a class="btn btn--dark js-live-link" href="https://www.twitch.tv/bk_manager" target="_blank" rel="noopener noreferrer">
+                <i class="live-dot live-dot--pulse" aria-hidden="true"></i>
+                <span data-stream-cta>Watch live on Twitch</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+              <div class="live-status" data-live-status>
+                <i class="live-dot live-dot--pulse" aria-hidden="true"></i>
+                <span data-live-status-text>Live now — Ranked grind &amp; chat loadouts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="schedule-card">
+            <div class="schedule-head">
+              <span>Weekly schedule</span>
+              <span>All times ET</span>
+            </div>
+            <ul class="schedule-list" id="schedule-list"></ul>
+            <p class="schedule-note">Follow on Twitch or YouTube to get pinged when I go live.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section socials" id="socials" aria-labelledby="socials-title">
+      <div class="container">
+        <div class="socials-panel reveal">
+          <div class="socials-head">
+            <div>
+              <p class="eyebrow eyebrow--dark"><span class="eyebrow-num">05</span> Socials</p>
+              <h2 id="socials-title">Pick your<br><span class="outline-cream">platform.</span></h2>
+            </div>
+            <p>New loadouts land first on X and TikTok. Full breakdowns live on YouTube. The chaos happens live on Twitch. Come say hi wherever you hang out.</p>
+          </div>
+          <div class="social-grid" id="social-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2Z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-name" data-brand>NOVA</span>
+          <span class="brand-tag">WZ</span>
+        </a>
+        <p class="footer-tag">WZ metas. Live mayhem. Zero filler.</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#metas">Metas</a>
+          <a href="#videos">Videos</a>
+          <a href="#settings">Settings</a>
+          <a href="#streams">Streams</a>
+          <a href="#socials">Socials</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> <span data-brand>NOVA</span>. All rights reserved.</p>
+        <p>Built for the next drop.</p>
+        <a class="footer-back" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
