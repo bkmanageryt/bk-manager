@@ -5,110 +5,111 @@
 ------------------------------------------------------------------- */
 const SITE_CONFIG = {
   brand: {
-    name: "NOVA",
-    displayName: "Nova",
+    name: "BK",
+    displayName: "BK",
     live: true,
     livePlatform: "Twitch",
     liveUrl: "https://www.twitch.tv/bk_manager",
     channelUrl: "https://www.youtube.com/@bk_manager",
     streamHandle: "twitch.tv/bk_manager",
-    liveTitle: "Ranked grind & chat loadouts",
+    liveTitle: "Warzone with chat",
     liveViewers: "1.2K"
   },
 
   socials: [
-    { id: "youtube", name: "YouTube", handle: "@bk_manager", note: "Videos & VODs", url: "https://www.youtube.com/@bk_manager" },
-    { id: "twitch", name: "Twitch", handle: "@bk_manager", note: "Live 4 nights a week", url: "https://www.twitch.tv/bk_manager" },
-    { id: "tiktok", name: "TikTok", handle: "@yourhandle", note: "Clips & hot takes", url: "https://www.tiktok.com/" },
-    { id: "x", name: "X", handle: "@yourhandle", note: "Meta drops & updates", url: "https://x.com/" },
-    { id: "instagram", name: "Instagram", handle: "@yourhandle", note: "Behind the scenes", url: "https://www.instagram.com/" },
-    { id: "discord", name: "Discord", handle: "The Squad", note: "Games with the community", url: "https://discord.com/" }
+    { id: "youtube", name: "YouTube", handle: "@bk_manager", note: "Videos, shorts & clips", url: "https://www.youtube.com/@bk_manager" },
+    { id: "twitch", name: "Twitch", handle: "@bk_manager", note: "Live Warzone streams", url: "https://www.twitch.tv/bk_manager" },
+    { id: "discord", name: "Discord", handle: "discord.gg/Q4fZvCPjHE", note: "Games with the community", url: "https://discord.gg/Q4fZvCPjHE" }
   ],
 
   metaFilters: [
     { key: "all", label: "All" },
-    { key: "s", label: "S-Tier" },
     { key: "ar", label: "AR" },
     { key: "smg", label: "SMG" },
-    { key: "sniper", label: "Sniper" },
-    { key: "shotgun", label: "Shotgun" }
+    { key: "marksman", label: "Marksman" },
+    { key: "sniper", label: "Sniper" }
   ],
 
-  /* Sample loadouts — replace names and attachments with your own builds. */
+  /* MW4 Warzone meta picks — Season 1 Reloaded, updated Dec 30, 2026. */
   metas: [
     {
-      id: "striker",
-      weapon: "Striker",
-      className: "SMG",
-      classKey: "smg",
-      tier: "S",
-      bestFor: "Resurgence",
-      role: "Close-range shredder",
-      attachments: ["XRK Cyclone barrel", "No stock", "40 Round Mag", "Sakin ZX grip", "Recoil Reduction"]
-    },
-    {
-      id: "mcw",
-      weapon: "MCW",
+      id: "axion",
+      weapon: "Axion",
       className: "AR",
       classKey: "ar",
       tier: "S",
-      bestFor: "Ranked Play",
-      role: "All-round laser beam",
-      attachments: ["16.5″ Cyclone barrel", "Hiss Short Light stock", "40 Round Mag", "DR-6 handstop", "VLK LZR 7MW"]
+      bestFor: "Long range",
+      role: "The #1 AR in Warzone",
+      image: "assets/weapons/axion.png",
+      attachments: ["Schlager Visiv-5", "FSS TAC90 Grip", "Matuzek S5-Brace", "TA Harrow Stock", "Matuzek Lockgrip"]
     },
     {
-      id: "katt-amr",
-      weapon: "KATT-AMR",
+      id: "iso-nightshade",
+      weapon: "ISO Nightshade",
+      className: "SMG",
+      classKey: "smg",
+      tier: "S",
+      bestFor: "Close range",
+      role: "The #1 SMG in Warzone",
+      image: "assets/weapons/iso-nightshade.png",
+      attachments: ["Demo STP-1", "ZLR Carbon-900", "Schlager Visiv-5", "FSS TAC90 Grip", "XRK Herder 40"]
+    },
+    {
+      id: "mosin-nagant",
+      weapon: "Mosin-Nagant",
+      className: "Marksman",
+      classKey: "marksman",
+      tier: "S",
+      bestFor: "Long range",
+      role: "Top marksman rifle in MW4",
+      image: "assets/weapons/mosin-nagant.png",
+      attachments: ["Cronen R808", "DS RKT-90", "762 Dozor Barrel", "Lockwood Eagle Stock", "TV-Light 7-Bolt"]
+    },
+    {
+      id: "kg-7-vulcan",
+      weapon: "KG-7 Vulcan",
       className: "Sniper",
       classKey: "sniper",
-      tier: "A",
-      bestFor: "Battle Royale",
-      role: "One-shot problem solver",
-      attachments: ["Zang-34 Barrel", "FSS OLE-V Laser", "Sonic Suppressor XL", "No Stock", "Quick Bolt"]
-    },
-    {
-      id: "lockwood-680",
-      weapon: "Lockwood 680",
-      className: "Shotgun",
-      classKey: "shotgun",
-      tier: "A",
-      bestFor: "Resurgence",
-      role: "Tight-quarters bully",
-      attachments: ["Lockwood Defender barrel", "Sawed-off Stock", "Express Light Bolt", "Matuzek 812 Barrel", "FTAC Ripper 56"]
+      tier: "S",
+      bestFor: "Long range",
+      role: "The #1 sniper in Warzone",
+      image: "assets/weapons/kg-7-vulcan.png",
+      attachments: ["Ivanov QR600", "Cronen R808", "TT BAEM 12\"", "TT Type 40 Comb", "KT76 Light Bolt"]
     }
   ],
 
+  /* Real videos from youtube.com/@bk_manager — thumbnails are the real YouTube images. */
   videos: [
     {
-      title: "The only Striker build you need this season",
-      category: "Meta breakdown",
-      duration: "08:42",
-      views: "128K views",
-      date: "2 days ago",
-      image: "assets/video-1.jpg",
-      url: "https://www.youtube.com/@bk_manager"
+      title: "Number one Delaware warzone ps5 player",
+      category: "Warzone stream",
+      duration: "1:08:22",
+      views: "6 views",
+      date: "Oct 26, 2025",
+      image: "assets/videos/warzone-stream.jpg",
+      url: "https://www.youtube.com/watch?v=BQ4wIA_g3k0"
     },
     {
-      title: "Controller vs. mouse & keyboard: what actually wins in WZ?",
-      category: "Loadout test",
-      duration: "12:16",
-      views: "64K views",
-      date: "5 days ago",
-      image: "assets/video-2.jpg",
-      url: "https://www.youtube.com/@bk_manager"
+      title: "He thought he was hunting me. 💀",
+      category: "Warzone short",
+      duration: "0:46",
+      views: "144 views",
+      date: "Dec 23, 2026",
+      image: "assets/videos/warzone-short-hunting.jpg",
+      url: "https://www.youtube.com/shorts/zg_lI49C1h4"
     },
     {
-      title: "Chat picks my loadout — 1v4 clutch edition",
-      category: "Stream highlight",
-      duration: "01:08",
-      views: "212K views",
-      date: "1 week ago",
-      image: "assets/stream-hero.jpg",
-      url: "https://www.youtube.com/@bk_manager"
+      title: "Solo clutch",
+      category: "Warzone clip",
+      duration: "3:00",
+      views: "7 views",
+      date: "Mar 11, 2026",
+      image: "assets/videos/warzone-clip-solo-clutch.jpg",
+      url: "https://www.youtube.com/watch?v=Rv4YmzCjNLs"
     }
   ],
 
-  /* Settings — replace with your real setup and the pros you rate. */
+  /* Settings — my setup, plus real CDL pro settings (source: thecodlocker.com/mw4-pro-settings.html). */
   settings: {
     mine: {
       platform: "PC · Controller",
@@ -153,42 +154,42 @@ const SITE_CONFIG = {
     },
     pros: [
       {
-        id: "vex",
-        name: "Vex",
+        id: "dashy",
+        name: "Dashy",
         input: "Controller",
-        role: "Aggressive slayer",
+        role: "OpTic Texas",
         settings: [
-          { label: "Sensitivity", value: "7 – 7" },
-          { label: "Field of view", value: "112" },
-          { label: "Aim curve", value: "Dynamic" },
-          { label: "Deadzone", value: "0.02" },
-          { label: "Audio mix", value: "Headphones" }
+          { label: "Sensitivity", value: "1.70" },
+          { label: "Field of view", value: "98" },
+          { label: "Left stick", value: "1 to 75" },
+          { label: "Right stick", value: "3 to 99" },
+          { label: "Layout", value: "Default Flipped" }
         ]
       },
       {
-        id: "kilo",
-        name: "Kilo",
+        id: "shotzzy",
+        name: "Shotzzy",
         input: "Controller",
-        role: "Ranked IGL",
+        role: "OpTic Texas",
         settings: [
-          { label: "Sensitivity", value: "6 – 6" },
-          { label: "Field of view", value: "105" },
-          { label: "Aim curve", value: "Standard" },
-          { label: "Deadzone", value: "0.04" },
-          { label: "Audio mix", value: "Headphones" }
+          { label: "Sensitivity", value: "1.75" },
+          { label: "Field of view", value: "100" },
+          { label: "Left stick", value: "0 to 75" },
+          { label: "Right stick", value: "3 to 99" },
+          { label: "Layout", value: "Default Flipped" }
         ]
       },
       {
-        id: "nyx",
-        name: "Nyx",
-        input: "Mouse & keyboard",
-        role: "Long-range sniper",
+        id: "simp",
+        name: "Simp",
+        input: "Controller",
+        role: "FaZe Vegas",
         settings: [
-          { label: "Sensitivity", value: "4.8" },
-          { label: "DPI", value: "800" },
-          { label: "Field of view", value: "120" },
-          { label: "ADS multiplier", value: "0.9" },
-          { label: "Audio mix", value: "Headphones" }
+          { label: "Sensitivity", value: "1.75" },
+          { label: "Field of view", value: "103" },
+          { label: "Left stick", value: "0 to 70" },
+          { label: "Right stick", value: "3 to 99" },
+          { label: "Layout", value: "Default" }
         ]
       }
     ]
@@ -220,13 +221,6 @@ const UI_ICONS = {
   arrowUpRight: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
   copy: '<svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg>',
   check: '<svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>'
-};
-
-const WEAPON_SVGS = {
-  ar: '<svg viewBox="0 0 260 90" fill="currentColor" aria-hidden="true"><path d="M4 34 16 27h24v22H19L8 44Z"/><rect x="38" y="27" width="98" height="23" rx="4"/><path d="M58 50h18l-8 28H50Z"/><path d="M92 50h24l-6 30H84Z"/><rect x="134" y="29" width="76" height="15" rx="4"/><rect x="208" y="31" width="42" height="7" rx="3"/><rect x="246" y="28" width="11" height="13" rx="2"/><rect x="54" y="21" width="96" height="6" rx="2"/><rect x="92" y="8" width="42" height="13" rx="5"/><rect x="99" y="21" width="8" height="4"/><rect x="120" y="21" width="8" height="4"/><path d="m150 29 4-11h5l2 11Z"/><path d="M78 50q8 12 16 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>',
-  smg: '<svg viewBox="0 0 260 90" fill="currentColor" aria-hidden="true"><rect x="4" y="26" width="11" height="28" rx="3"/><rect x="14" y="31" width="28" height="9" rx="3"/><rect x="38" y="25" width="98" height="25" rx="5"/><rect x="136" y="32" width="58" height="9" rx="4"/><rect x="192" y="28" width="14" height="17" rx="3"/><path d="M56 50h18l-7 28H50Z"/><rect x="98" y="48" width="20" height="38" rx="4" transform="rotate(-8 108 62)"/><rect x="140" y="41" width="13" height="25" rx="4"/><rect x="54" y="19" width="62" height="6" rx="2"/><rect x="76" y="9" width="26" height="11" rx="4"/><path d="M80 50q9 12 19 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>',
-  sniper: '<svg viewBox="0 0 260 90" fill="currentColor" aria-hidden="true"><path d="M2 36 16 28h32v22H18L6 45Z"/><rect x="26" y="17" width="44" height="10" rx="4"/><rect x="48" y="27" width="102" height="21" rx="4"/><rect x="150" y="31" width="94" height="6" rx="3"/><rect x="242" y="26" width="14" height="16" rx="2"/><rect x="86" y="6" width="62" height="11" rx="5.5"/><rect x="96" y="17" width="7" height="8"/><rect x="132" y="17" width="7" height="8"/><rect x="76" y="43" width="7" height="16" rx="3"/><circle cx="79" cy="62" r="5"/><rect x="98" y="48" width="25" height="17" rx="3"/><path d="M60 48h18l-8 30H52Z"/><path d="M82 50q9 10 16 1" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>',
-  shotgun: '<svg viewBox="0 0 260 90" fill="currentColor" aria-hidden="true"><path d="M4 34 16 27h26v22H19L8 44Z"/><rect x="40" y="27" width="76" height="23" rx="4"/><rect x="112" y="27" width="140" height="8" rx="4"/><rect x="112" y="38" width="114" height="8" rx="4"/><rect x="154" y="34" width="46" height="16" rx="6"/><path d="M58 50h18l-8 28H50Z"/><rect x="48" y="20" width="60" height="6" rx="2"/><path d="m138 27 3-8h6l2 8Z"/><path d="M82 50q9 12 18 0" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>'
 };
 
 const esc = (value = "") =>
@@ -357,7 +351,7 @@ function init() {
         </div>
         <div class="meta-art">
           <span class="meta-index" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
-          <div class="meta-weapon" aria-hidden="true">${WEAPON_SVGS[meta.classKey] || WEAPON_SVGS.ar}</div>
+          <div class="meta-weapon" aria-hidden="true"><img src="${esc(meta.image)}" alt="" loading="lazy" width="320" height="96"></div>
           <span class="meta-art-label">${esc(meta.bestFor)}</span>
         </div>
         <div class="meta-details">
@@ -371,7 +365,7 @@ function init() {
             <span class="copy-label">Copy loadout</span>
             ${UI_ICONS.copy}${UI_ICONS.check}
           </button>
-          <span class="meta-verified"><i aria-hidden="true"></i> Ranked-tested</span>
+          <span class="meta-verified"><i aria-hidden="true"></i> MW4 meta pick</span>
         </div>
       </article>
     `).join("");
@@ -386,7 +380,6 @@ function init() {
 
     const matchesFilter = (meta, key) => {
       if (key === "all") return true;
-      if (key === "s") return String(meta.tier).toLowerCase() === "s";
       return meta.classKey === key;
     };
 
@@ -447,7 +440,7 @@ function init() {
       return `
         <a class="video-card ${featured ? "video-card--featured" : "video-card--side"} reveal" href="${esc(video.url)}" target="_blank" rel="noopener noreferrer" style="--delay: ${Math.min(index, 2) * 80}ms" aria-label="${esc(video.title)} — watch video (opens in a new tab)">
           <span class="video-thumb">
-            <img src="${esc(video.image)}" alt="" loading="lazy" width="1200" height="648">
+            <img src="${esc(video.image)}" alt="" loading="lazy" width="1280" height="720">
             <span class="video-cat">${esc(video.category)}</span>
             <span class="play-orb" aria-hidden="true">${UI_ICONS.play}</span>
             <span class="video-duration">${esc(video.duration)}</span>
